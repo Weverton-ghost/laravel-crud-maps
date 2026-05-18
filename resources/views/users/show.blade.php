@@ -23,7 +23,7 @@
 
             <x-alert />
 
-            <dl class="row">
+            <dl class="row text-light">
 
                 <dt class="col-sm-3">ID</dt>
                 <dd class="col-sm-9">{{ $user->id }}</dd>

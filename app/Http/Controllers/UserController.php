@@ -60,7 +60,6 @@ class UserController extends Controller
                 'longitude' => $data['longitude'] ?? null,
             ]);
             
-
             // Se chegou até aqui sem erros, confirma no banco
             DB::commit();
 
